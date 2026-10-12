@@ -1,0 +1,1 @@
+[Wiki home](https://github.com/Noctharion/MyInstaAPP/wiki) · [Official releases](https://myinsta.dev/releases) · [Support](https://myinsta.dev/support) · [Public repository](https://github.com/Noctharion/MyInstaAPP)
