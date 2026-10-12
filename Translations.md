@@ -2,7 +2,7 @@
 
 Translation support is being prepared for **MyInsta v27.0.1**. MyInsta's own interface follows the language selected **inside Instagram**, including **Follow system**. There is no separate MyInsta language selector. A released APK must include the translation system to use these language packs.
 
-The initial catalogues contain **1,322 entries**: 1,304 strings and 18 plural templates, complete in English and European Portuguese. Both are bundled for the first offline opening. Settings, help, About, search, downloads, notifications, the Unsent archive, Instants, injected menus, themes, fonts and accessibility text use the same system. Search recognizes translated labels and their English equivalents.
+The catalogues contain **1,322 entries each**: 1,304 strings and 18 plural templates, complete in English (`en`), European Portuguese (`pt-PT`), Brazilian Portuguese (`pt-BR`), Spanish (`es`), German (`de`) and French (`fr`). English and European Portuguese are bundled for the first offline opening. The other four languages are downloaded when needed and then remain available from the local cache. Settings, help, About, search, downloads, notifications, the Unsent archive, Instants, injected menus, themes, fonts and accessibility text use the same system. Search recognizes translated labels and their English equivalents.
 
 IDs, saved states, filenames, message characters, captions, usernames and user-defined theme/font names keep their existing meanings. Brand and font names stay unchanged. Translation does not change the language of another person's content.
 
@@ -22,7 +22,7 @@ Plural entries support `zero`, `one`, `two`, `few`, `many` and `other`; **other 
 
 Publication creates an immutable `translations/packs/<locale>/<revision>-<sha256>.json` file and updates the [public index](https://github.com/Noctharion/MyInstaAPP/blob/main/translations/index.json). Increase the revision for a published correction and retain older packs. Translation changes for an APK that already includes the system do not require an APK rebuild.
 
-Locale selection prefers an exact pack, then its language/script default, then English. Initially, pt-BR uses the pt-PT language default until an exact pack is supplied. Simplified and Traditional Chinese can use separate Hans/Hant defaults. Missing entries in a partial pack fall back to English; plural rules follow the entry's language, while displayed numbers and dates follow Instagram's effective locale.
+Locale selection prefers an exact pack, then its language/script default, then English. The published exact pt-BR pack is used for Brazilian Portuguese. Other Portuguese variants without an exact pack use the pt-PT default. Simplified and Traditional Chinese can use separate Hans/Hant defaults. Missing entries in a partial pack fall back to English; plural rules follow the entry's language, while displayed numbers and dates follow Instagram's effective locale.
 
 ## Offline and updates
 
@@ -31,3 +31,9 @@ Index checks are rate limited, at most daily, and only needed packs are fetched 
 Each open page, menu, dialog or notification keeps its language snapshot. A downloaded correction is used on the next opening, avoiding changes to an existing dialog or edit. Translation lookup itself uses memory.
 
 When reporting a wording or layout problem, include the selected Instagram language, the MyInsta version, the screen/control and the text that needs correction. Long labels, larger fonts and right-to-left layouts should be reviewed in the actual app as well as validated in JSON.
+
+## Development validation
+
+All six published catalogues pass coverage, placeholder and JSON checks. Their live HTTPS files match the size and SHA-256 in the index, and conditional index requests return ETag 304 responses. Automated cache, fallback, corruption and compatibility tests passed; a separate Android probe also checked the production cache and Android ICU/bidirectional behavior. Development APKs were built and checked for all four architectures in both Clone and UnClone.
+
+Validation inside the actual Instagram UI remains pending: choosing an app language different from the system, Follow system, language-change relaunch, long text, large fonts and right-to-left layouts. These development builds do not replace the published v27.0.0 release.
