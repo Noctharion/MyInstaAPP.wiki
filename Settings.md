@@ -1,5 +1,19 @@
 # MyInsta settings
 
+## Current v27.0.1 development
+
+The development settings menu offers Grid and List views of the same controls. Search and the view selector share a row when space permits; narrow windows, larger text and long labels use separate rows. The introduction is smaller than the MyInsta title. The selected presentation is saved locally and preserves feature preferences and defaults.
+
+Personalization, Privacy & control and On Instagram group the feature areas. Backup, Updates, Help & support, Advanced options and About have dedicated MyInsta entries. Related links open the existing control, and Unsent Messages remains available through Messages.
+
+The toolbar's **Support** action and **About → Support MyInsta** open the same optional panel with separate Ko-fi actions for Spartan and Bluepapilte. Support destinations belong to the app and cannot be replaced by imported settings.
+
+Use **Backup** for MyInsta settings exports. Native Instagram DevFlags have their own import/export under **Advanced options → Instagram developer settings**. Selecting the wrong file type points to its dedicated importer before any write. Account-bound file-picker results are rejected after their originating session changes.
+
+These source changes do not replace the published v27.0.0 release. Actual layout, accessibility, file-picker and browser-handoff acceptance remain device checks.
+
+## Published v27.0.0 reference
+
 Hold the three-line menu button on the Instagram profile to open MyInsta. A normal tap retains Instagram's action.
 
 ## Organization
