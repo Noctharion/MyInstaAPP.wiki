@@ -19,9 +19,15 @@ Open **MyInsta → Ghost Mode**. Choose the privacy controls individually, and u
 
 **Remove Seen Status → options** contains independent **Seen after reply**, **Seen after reacting**, **Mark conversations as read** and **Mark as seen button** choices. They are exceptions for the selected conversation, rather than turning off Ghost Mode everywhere.
 
-With **Keep View-Once Media** enabled, the chat-header button and Seen after reply preserve eligible private media while requesting the conversation receipt. With it disabled, those actions can also mark eligible pending incoming media as seen. Reaction marking remains conversation-only. The inbox **Mark conversations as read** action has its own explicit media-consumption behavior, including when permanent-media protection is enabled. See [Stories and messaging](Stories-and-Messaging) before choosing an action.
+With **Keep View-Once Media** enabled, Seen after reply preserves eligible private media while requesting the conversation receipt; reaction marking remains conversation-only. The header button normally preserves that protection too, but current development intentionally allows the complete explicit native action, including protected-media consumption, when **Mark media as opened for me** is enabled. Conversation reading alone does not enable that exception. The inbox **Mark conversations as read** action retains its complete explicit media-consumption behavior. See [Local reading](Local-Reading) and [Stories and messaging](Stories-and-Messaging) before choosing an action.
 
 **Anonymous Story Viewing → options** can show a manual **Mark as seen** action or mark the selected Story after a successful like, reaction or reply. These actions target that Story; simply opening other Stories does not authorize their receipts.
+
+## Local reading in current development
+
+**Ghost Mode → Local reading** has independent **Mark conversations as read for me** and **Mark media as opened for me** switches, both initially off. They record device-only evidence after verified reading or successful visible opening and adapt supported highlights/indicators. Opening a conversation never marks its media opened. New messages still need their own evidence. Unread filters/counts, the native participant/status media subtitle and Android notifications remain unchanged.
+
+These switches do not join the Ghost preset or active-protection indicator, and automatic markers create no receipt queue or consumption action. Their history is separated by account and excluded from settings backups. See [Local reading](Local-Reading) for supported players, explicit Mark as unread, the separate manual header exception and the pending device-validation boundary.
 
 ## Quick toggle and status
 

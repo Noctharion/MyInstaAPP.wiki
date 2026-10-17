@@ -10,7 +10,7 @@ The toolbar's **Support** action and **About → Support MyInsta** open the same
 
 Use **Backup** for MyInsta settings exports. Native Instagram DevFlags have their own import/export under **Advanced options → Instagram developer settings**. Selecting the wrong file type points to its dedicated importer before any write. Account-bound file-picker results are rejected after their originating session changes.
 
-These source changes do not replace the published v27.0.0 release. Actual layout, accessibility, file-picker and browser-handoff acceptance remain device checks.
+**Ghost Mode → Local reading** adds independent, initially disabled conversation-read and media-opened choices. Settings backups can retain those switch preferences but exclude the separate account-bound reading/opening history. See [Local reading](Local-Reading), including its explicit header-action contract. These source changes do not replace the published v27.0.0 release. Actual layout, accessibility, file-picker and browser-handoff acceptance remain device checks.
 
 ## Published v27.0.0 reference
 

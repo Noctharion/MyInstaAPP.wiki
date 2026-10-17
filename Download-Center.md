@@ -26,9 +26,19 @@ The action uses the existing download folders, queue and result notifications. W
 
 ## Messages
 
-Supported DM media and voice messages use **Download** in the native message action menu. Voice files retain their detected format; they are not renamed to MP3. The visual-message viewer also has a download long press. This requires currently available media and cannot recover expired media.
+Supported DM media and voice messages use **Download** in the native message action menu. Voice files retain their detected format; they are not renamed to MP3. The visual-message viewer also has a download long press. It requires a currently valid source or the supported validated cache described below; an ID or expired URL alone cannot recover media.
 
 Saving a voice file is separate from [Ghost Mode](Ghost-Mode) controls for listened receipts.
+
+### Protected-media availability in current development
+
+The v27.0.1 development build offers Save only when it can establish an actual source. A message ID or retained URL alone is insufficient. A complete matching native payload with a current URL lease can use the existing downloader and its quality/audio handling. Eligible unopened media and replayable media with exactly one previous view can use that route; consumed once-only media, exhausted replays and expired or unknown leases need validated cache bytes. A current lease cannot guarantee a later CDN request succeeds. Menus do not make a network probe or refresh a source by ID.
+
+Cache checks run on a bounded worker. Full photos require the matching main-image cache bytes, valid dimensions, a successful sampled decode and a complete encoded body; a thumbnail is insufficient. Video cache recovery requires the exact selected progressive source, a known positive total length and committed readable spans with no gaps. The supported nonfragmented MP4 path validates its track metadata and complete sample ranges. It does not claim to decode every frame.
+
+Save rechecks the account, item and source, then validates and publishes the same temporary byte copy. Probes do not mark an item opened, consume it or create a download. Availability updates asynchronously, so an immediately opened menu can omit Save until a check completes. Opening media locally and downloading it remain independent of the [Local reading](Local-Reading) switches.
+
+DASH/HLS, fragmented MP4, separate adaptive audio/video ranges, partial or unknown-length bodies, unsupported/encrypted sample descriptions and other cache implementations are outside cache recovery. A supported complete native payload can still use a current URL lease. Keep View-Once Media cannot recreate bytes that are absent. Ordinary message, voice and Reel downloads retain their existing routes. Android storage-provider, publication and playback acceptance of this development path remains pending.
 
 ## Folders and notifications
 
@@ -36,10 +46,10 @@ Photos and videos default to **Pictures/MyInsta** on Android 11 and later. Andro
 
 The menu contains the advanced toggle, audio-extraction visibility, username subfolders, quick-carousel toggle and download folder. The former history/progress screen and technical storage-information row have been removed.
 
-A foreground notification shows transfer progress and allows cancellation. **Download complete** opens the saved file; **Download failed** includes **Retry**. Terminal notifications remain after the service stops. If notifications or the results channel are disabled, a toast reports the result. The app keeps a bounded internal queue to handle multiple items safely, without a separate history screen. Expired links require reopening the source media. Work interrupted by a process restart does not silently resume; reopen the media and download again.
+A foreground notification shows transfer progress and allows cancellation. **Download complete** opens the saved file; **Download failed** includes **Retry**. Terminal notifications remain after the service stops. If notifications or the results channel are disabled, a toast reports the result. The app keeps a bounded internal queue to handle multiple items safely, without a separate history screen. Without a supported validated cache copy, expired links require reopening an available source. Work interrupted by a process restart does not silently resume; reopen the media and download again.
 
 ## Quality and implementation limits
 
 Best available currently means the highest pixel resolution among variants exposed by Instagram's media model. This does not compare equal-resolution bitrates, request hidden higher-quality sources, or recreate detail. Available qualities vary by media and account.
 
-Profile photos can also be saved from the [photo viewer](Feed-and-Stories). Downloads require currently available media. Unsupported encrypted-message representations and expired URLs cannot be recovered by this feature.
+Profile photos can also be saved from the [photo viewer](Feed-and-Stories). Downloads require currently available media. Unsupported encrypted-message representations remain unavailable. An expired URL alone is insufficient; the bounded supported cache-export path above requires the actual complete bytes.

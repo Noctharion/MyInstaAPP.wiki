@@ -21,4 +21,4 @@ Open the [MyInsta settings](Settings) by holding the profile's three-line menu b
 
 Most settings affect later views or operations. Some content changes offer a restart reminder; app/chat font and emoji changes need a restart to finish applying. Theme previews and Story font additions have their own workflows. [Settings](Settings) explains when changes apply and what About → Export / Import includes.
 
-MyInsta uses content and metadata available to the installed Instagram base. These controls do not recover expired or unavailable media, grant server permissions, or guarantee identical behavior across every account-controlled layout. Each guide explains the scope that matters when using its controls.
+MyInsta uses content and metadata available to the installed Instagram base. These controls do not recreate missing media, grant server permissions, or guarantee identical behavior across every account-controlled layout. Supported cache export needs complete bytes already available on the device; an expired URL alone is insufficient. Each guide explains the scope that matters when using its controls.

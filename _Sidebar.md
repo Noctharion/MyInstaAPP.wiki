@@ -22,6 +22,7 @@
 
 - [Feed and profiles](https://github.com/Noctharion/MyInstaAPP/wiki/Feed-and-Stories)
 - [Stories and messaging](https://github.com/Noctharion/MyInstaAPP/wiki/Stories-and-Messaging)
+- [Local reading](https://github.com/Noctharion/MyInstaAPP/wiki/Local-Reading)
 - [Story organizer](https://github.com/Noctharion/MyInstaAPP/wiki/Story-Organizer)
 - [Keep Unsent Messages](https://github.com/Noctharion/MyInstaAPP/wiki/Unsent-Messages)
 - [Download Center](https://github.com/Noctharion/MyInstaAPP/wiki/Download-Center)

@@ -31,9 +31,11 @@ Under **Ghost Mode → Anonymous Story Viewing → options**, Show Mark as seen 
 - **Mark as seen button:** adds an independent double-check button to the open chat header while Remove Seen Status is enabled. It requests the latest eligible incoming conversation receipt.
 - **Mark conversations as read:** exposes an explicit inbox-menu action for the chosen conversation. Open the conversation and retry if necessary metadata is unavailable.
 
-**Keep View-Once Media on:** Seen after reply and the chat-header button preserve eligible private media while requesting the conversation marker; the inbox can still show unopened media. **Keep View-Once Media off:** those actions can also mark eligible pending incoming media up to their captured boundary as seen. Expired, outgoing, consumed and later incoming media are excluded.
+**Keep View-Once Media on:** Seen after reply preserves eligible private media. The chat-header button normally does too; in current development, enabling **Mark media as opened for me** intentionally allows its complete explicit action, including eligible protected-media consumption. Enabling conversation reading alone does not grant that exception. **Keep View-Once Media off:** reply/header actions can also mark eligible pending incoming media up to their captured boundary as seen. Expired, outgoing, consumed and later incoming media are excluded. Reactions remain conversation-only and retain their Keep protection.
 
 The inbox Mark conversations as read action is different: its explicit action can consume eligible unopened incoming view-once/replayable media in the local store even while permanent-media protection is enabled. It does not change the saved protection preference. Receipt requests remain subject to connectivity and native queue delivery.
+
+Local presentation has separate, initially disabled [Local reading](Local-Reading) controls. Automatic markers never perform these explicit receipt actions.
 
 ## Upload audio
 

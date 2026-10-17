@@ -2,7 +2,7 @@
 
 MyInsta adds privacy controls, downloads and appearance choices to Instagram on Android. This public wiki explains the controls and how to use them. Open MyInsta settings by holding the three-line menu button on your Instagram profile; a normal tap keeps Instagram's usual action.
 
-The V27 guides describe the Instagram 447.0.0.55.81 base, with Android 9 or later. Translation support is in development for v27.0.1. English and European Portuguese cover all 1,567 current entries; Brazilian Portuguese, Spanish, German and French retain 1,415 translated entries each, with English fallback for the remaining text. Check the [official releases](https://myinsta.dev/releases) for the APKs currently available.
+The V27 guides describe the Instagram 447.0.0.55.81 base, with Android 9 or later. Translation support is in development for v27.0.1. English and European Portuguese cover all 1,597 current entries; Brazilian Portuguese, Spanish, German and French retain 1,415 translated entries each, with English fallback for the remaining text. Check the [official releases](https://myinsta.dev/releases) for the APKs currently available.
 
 Clone uses the MyInsta name and a separate Android package, allowing a separate installation. UnClone keeps Instagram's package, name and launcher icon. Choose the variant and architecture offered for your device.
 
