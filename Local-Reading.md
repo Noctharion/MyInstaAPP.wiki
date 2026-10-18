@@ -1,11 +1,13 @@
 # Local reading
 
-This page describes the current **v27.0.1 development** feature for Instagram 447. It does not change the scope of previously published releases. Open **MyInsta → Ghost Mode → Local reading**.
+This page describes the current **v27.0.1 development** feature for Instagram 447. It does not change the scope of previously published releases. Open **MyInsta → Privacy → Local reading**.
 
 | Setting | Local result |
 | --- | --- |
 | Mark conversations as read for me | Removes the supported inbox unread highlight when the exact known incoming messages covered by a verified reading event have local read evidence |
 | Mark media as opened for me | Removes the supported unopened indicator for the particular incoming photo or video after a verified successful visible opening |
+
+The inbox title, digest and unread dot update together after a confirmed local read. The preview and matching timestamp describe the current native message head, using Instagram's own text and time formatters; older pending media and exact or capped unread counts no longer replace that preview. Read text and timestamps use the native read color. The pending-media play indicator disappears after all items in the complete current native pending set have confirmed local openings. Retained rows use the newest accepted message data for both the preview and this indicator. Unknown or new media keeps the indicator. Retained media remains playable inside the conversation. These drawing changes do not alter native unread state or send a receipt.
 
 Both switches default **off** and work independently. They do not join the Ghost quick-toggle selection or count toward its active-protection icon. Preferences are shared within the installation; reading history is separated by account, conversation and message.
 
@@ -39,6 +41,8 @@ MyInsta stores only account, conversation and message identifiers with retention
 
 Settings backups can retain the two switch choices but exclude this history. The history is not exported automatically, externally synchronized or transferred to another device.
 
-Host tests and exact native-hook checks cover event attribution, persistence, presentation and separation from receipt/consumption paths. Fresh Android visual, player, sender/server and device acceptance of the development artifacts remains pending. The claim is limited to automatic local reading not changing native state or generating additional receipts; it does not make a broader claim about what Instagram or Meta can observe.
+Recreating the app's screen with the same active account session preserves its current verified message coverage. A reproduced screen-recreation bug had restored unread appearance while the saved read/opened markers were still present. Source coverage now follows the account-session identity; unfinished reading/opening callbacks still expire with their original screen. Logout and account changes require fresh coverage.
+
+Host tests and exact native-hook checks cover event attribution, persistence, presentation and separation from receipt/consumption paths. The signed ARM64 UnClone candidate was checked on one Android device after screen recreation and a cold process restart: the four reported inbox rows retained native read styling, current-message previews and matching timestamps without unread dots, counts or pending-media play indicators. Saved read/opened markers were restored, and instrumented receipt authorization and sending counters stayed zero during the checks. Both signed ARM64 variants passed the 20 canonical artifact gates; Clone was not installed. Other devices, unsupported players and recipient/server behavior remain unverified. The claim is limited to automatic local reading not changing native state or generating additional receipts; it does not make a broader claim about what Instagram or Meta can observe.
 
 See [Stories and messaging](Stories-and-Messaging) for explicit actions and [Download Center](Download-Center) for saving actually available media.
