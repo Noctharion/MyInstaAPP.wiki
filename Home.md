@@ -6,6 +6,8 @@ The V27 guides describe the Instagram 447.0.0.55.81 base, with Android 9 or late
 
 Clone uses the MyInsta name and a separate Android package, allowing a separate installation. UnClone keeps Instagram's package, name and launcher icon. Choose the variant and architecture offered for your device.
 
+The October 18 v27.0.1 development checkpoint removes a native resource-lookup retry that blocked the main thread during scrolling. Home, Explore and Reels were measured on one ARM64 phone with current effects active; some stalls remain. See the [development release notes](https://github.com/Noctharion/MyInstaAPP/blob/main/RELEASE-NOTES.md) for scope and validation limits. This does not announce a new stable or website APK release.
+
 ## Find a guide
 
 | Topic | Guide |
