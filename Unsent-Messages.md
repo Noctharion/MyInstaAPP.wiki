@@ -2,6 +2,16 @@
 
 Keep Unsent Messages preserves a local copy of received messages when the app observes the sender's unsend event. Open **MyInsta → Unsent Messages** to enable capture. Capture is off by default.
 
+## v27.0.1 development changes
+
+The archive toolbar now says **Unsent messages**. Its information button opens capture/storage explanations, leaving more space for the message list and compact counts. Back, search, filters, storage actions and the All messages/Conversations tabs remain available.
+
+Captured Instagram shares retain available native link and shared-content data. When a saved item contains a valid HTTP or HTTPS link, its content sheet offers an explicit **Open link** action as well as Copy. Opening uses the current account/session and Instagram's native route when available. Displaying a saved item does not open its URL or request remote content.
+
+The content sheet also preserves the original textual native message-type label when it was received, independently of the archive's filter category. Unknown types show their original label, helping identify an unsupported message without silently relabelling it. A sparse later update cannot replace a richer saved link or attachment record with an empty placeholder. Labels already discarded before capture cannot be reconstructed.
+
+These changes preserve captured information; they cannot recover links, message bytes or attachments that were never available locally. A known type label is not proof that its content was captured. New archive layout, link interaction and AMOLED media-viewer changes await Android acceptance for this development checkpoint.
+
 ## Conversation and archive
 
 Preserved messages appear in their original conversation with an **Unsent** marker. Tap a copy to open its content in a sheet above the conversation. Closing the sheet or an expanded attachment returns to the same conversation. Local actions include copying text, viewing/saving available attachments and removing the saved copy.
