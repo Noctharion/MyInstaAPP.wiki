@@ -50,6 +50,10 @@ Compaction requires Separate Search and keeps the selected tab and Search visibl
 
 Native button actions, long presses, avatars and badges remain attached to their existing objects. The new finish and interactions still require Android checks for animation, gestures, accessibility and visual quality across devices; source, JVM and DEX results do not establish those outcomes.
 
+### Turning tabs off (v27.0.2)
+
+Tabs can be turned off or moved on every screen type, including the ones whose tabs are pages you swipe between. When the new tab set needs it, **Apply** offers **Restart now**, because those screens only rebuild their pages at start. Home and Profile stay visible. The Classic look with Direct in the top bar opens the inbox full screen, as Instagram does; keep Direct in the bar to keep the bar there.
+
 ### Startup Tab (v27.0.1 development)
 
 Choose Startup Tab from the native destinations available in the current configuration. It follows tab identity, order and visibility, with a valid Home/visible-tab fallback. Only a fresh normal app-icon launch uses it; notification, link and restored-session destinations retain their native route.

@@ -50,6 +50,14 @@ The menu contains the advanced toggle, audio-extraction visibility, username sub
 
 A foreground notification shows transfer progress and allows cancellation. **Download complete** opens the saved file; **Download failed** includes **Retry**. Terminal notifications remain after the service stops. If notifications or the results channel are disabled, a toast reports the result. The app keeps a bounded internal queue to handle multiple items safely, without a separate history screen. Without a supported validated cache copy, expired links require reopening an available source. Work interrupted by a process restart does not silently resume; reopen the media and download again.
 
+## File name format (v27.0.2)
+
+**Downloads > File name format** builds file names from labels instead of a typed pattern. Tap a label to add it and tap it again to remove it; the numbers show the order and an example name updates as you go. Labels: **username**, **media ID**, **download date**, **posting date** and **type**. At least one label is needed to save. The download date is now one of these labels instead of a separate switch.
+
+## Open in another app (v27.0.2)
+
+The advanced download menu of a video has **Open in another app**, which hands the video to VLC, MX Player or another player installed on the phone without saving it first. **Downloads > Show Open in another app** (on by default) hides the row.
+
 ## Quality and implementation limits
 
 Best available currently means the highest pixel resolution among variants exposed by Instagram's media model. This does not compare equal-resolution bitrates, request hidden higher-quality sources, or recreate detail. Available qualities vary by media and account.

@@ -10,6 +10,10 @@ Open **MyInsta → Appearance → Fonts & emojis**. App/chat fonts, emoji appear
 | Creative text | An explicit conversion of draft characters before sending. Recipients can see the converted characters. |
 | Story fonts | Fonts selected in the native Story text editor, independently of app/chat fonts. |
 
+## Where emoji packs apply (v27.0.2)
+
+The App emoji pack also reaches feed captions, what you type in comments and the quick reactions above the comment, Direct and Story reply boxes. Direct reactions (the long-press reaction row and the reaction pills under messages) use the **Chat** emoji pack when it differs from the App pack. A restart finishes applying a new pack everywhere.
+
 ## Apply and import
 
 The text library includes **Inter, Roboto, Nunito, Lora and Caveat**, with a preview before applying. Use **Import font** to add a supported `.ttf` or `.otf` file. Each font remains selectable for app, chat and Story use independently. Restart Instagram after changing the app font, chat font or emoji style; **Restart to apply** appears while saved choices differ from the current session.

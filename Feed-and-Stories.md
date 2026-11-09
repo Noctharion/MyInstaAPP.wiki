@@ -11,6 +11,10 @@ The settings home separates **Feed and profiles** from **Stories**. Most toggles
 | Profile photo viewer | Hold a profile photo to open zoom, Save photo and Reset zoom |
 | Compact bottom navigation | Reduces synthetic bottom padding while retaining real system/keyboard insets |
 
+## Like animations (v27.0.2)
+
+**Feed > Likes > Change the like animation** changes the heart that plays when you double-tap a post: Instagram's own, MyInsta's animations or Instagram's Rings creator animations. **Import** adds your own animated WebP or GIF, which then appears in the picker as a custom animation. The picker opens taller so every animation is visible. Imported files stay on the phone.
+
 ## Selecting text
 
 - **Posts and Reels:** choose **Select text** in the native media menu for the full supplied caption.

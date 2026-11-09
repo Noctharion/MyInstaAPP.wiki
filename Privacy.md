@@ -17,6 +17,10 @@ The heart animation and local count update immediately. Unliking within the grac
 
 Leaving the foreground, switching accounts, destroying the originating screen or disabling the applicable protection cancels pending likes. Cancelled likes are not saved for a later restart. Comment likes and unsupported native paths keep their existing behavior.
 
+## Whole-app lock (v27.0.2)
+
+**Privacy > Lock > Ask again** chooses when the whole-app lock asks again: **Every time** (default), **After 1 minute** or **After 5 minutes**. It only asks when you come back to Instagram from another app or the home screen, never while you are using it.
+
 ## Ads and analytics
 
 Ad filtering does not remove organic content. Already displayed content can require a refresh, and alternate delivery paths may differ.
