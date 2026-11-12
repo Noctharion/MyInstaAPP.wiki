@@ -1,6 +1,6 @@
 # Local reading
 
-This page describes the current **v27.0.1 development** feature for Instagram 447. It does not change the scope of previously published releases. Open **MyInsta → Privacy → Local reading**.
+This page describes the local reading feature introduced in **v27.0.1**. Open **MyInsta → Privacy → Local reading**.
 
 | Setting | Local result |
 | --- | --- |
@@ -31,7 +31,7 @@ An explicit native **Mark as unread** clears local conversation-read evidence fo
 
 ## Explicit receipt actions
 
-The automatic markers above are separate from real manual receipt actions. In current development, enabling **Mark media as opened for me** also allows the chat-header **Seen / Mark as seen** button to perform the complete explicit native action, including eligible protected-media consumption even with **Keep View-Once Media** enabled. Enabling conversation reading alone does not grant this exception.
+The automatic markers above are separate from real manual receipt actions. Since v27.0.1, enabling **Mark media as opened for me** also allows the chat-header **Seen / Mark as seen** button to perform the complete explicit native action, including eligible protected-media consumption even with **Keep View-Once Media** enabled. Enabling conversation reading alone does not grant this exception.
 
 The inbox **Mark conversations as read** action already performs its complete native manual action. **Seen after reply** and **Seen after reacting** retain their existing Keep View-Once Media protection; reactions remain conversation-only. These actions still depend on their existing settings, captured message boundary, native queues and connectivity. Using a manual action is not a local-only read.
 

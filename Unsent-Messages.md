@@ -2,7 +2,7 @@
 
 Keep Unsent Messages preserves a local copy of received messages when the app observes the sender's unsend event. Open **MyInsta → Unsent Messages** to enable capture. Capture is off by default.
 
-## v27.0.1 development changes
+## v27.0.1 changes
 
 The archive toolbar now says **Unsent messages**. Its information button opens capture/storage explanations, leaving more space for the message list and compact counts. Back, search, filters, storage actions and the All messages/Conversations tabs remain available.
 

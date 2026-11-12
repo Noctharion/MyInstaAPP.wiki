@@ -23,7 +23,7 @@ With **Keep View-Once Media** enabled, Seen after reply preserves eligible priva
 
 **Anonymous Story Viewing → options** can show a manual **Mark as seen** action or mark the selected Story after a successful like, reaction or reply. These actions target that Story; simply opening other Stories does not authorize their receipts.
 
-## Local reading in current development
+## Local reading (v27.0.1)
 
 **Ghost Mode → Local reading** has independent **Mark conversations as read for me** and **Mark media as opened for me** switches, both initially off. They record device-only evidence after verified reading or successful visible opening and adapt supported highlights/indicators. Opening a conversation never marks its media opened. New messages still need their own evidence. Unread filters/counts, the native participant/status media subtitle and Android notifications remain unchanged.
 

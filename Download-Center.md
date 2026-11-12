@@ -30,7 +30,7 @@ Supported DM media and voice messages use **Download** in the native message act
 
 Saving a voice file is separate from [Ghost Mode](Ghost-Mode) controls for listened receipts.
 
-### Protected-media availability in current development
+### Protected-media availability (v27.0.1)
 
 Protected media with an existing native Media payload uses the same Download Center as other media, including its quality choices and configured destination. The bubble action and viewer icon preserve that route before and after local opening. When the native source is absent, the supported cache fallback below can save complete bytes that remain on the device. An ID alone cannot fetch a replacement, and source presence does not guarantee later CDN delivery. Menus and the viewer button do not make a network probe or refresh a source by ID.
 

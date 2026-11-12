@@ -21,7 +21,7 @@ The previous Discover people and suggested-content master switches migrate once 
 
 Save hides the bookmark action without deleting or unsaving media. The Instagram saved library remains available. Feed includes Home, Following and Favorites; posts covers other post viewers. Reels Save and Repost controls hide both the button and its counter. Native eligibility checks remain responsible for rendering when hiding is off. Changes rebuild the main activity once on return from settings, including previously cached components. Reverting all edits avoids the rebuild.
 
-## Navigation bar (v27.0.1 development)
+## Navigation bar (v27.0.1)
 
 Open **MyInsta > Appearance > Navigation bar**. This editor brings together **Tabs**, **Appearance**, **Motion** and **Advanced**. Existing navbar customization entries open the same editor.
 
@@ -54,7 +54,7 @@ Native button actions, long presses, avatars and badges remain attached to their
 
 Tabs can be turned off or moved on every screen type, including the ones whose tabs are pages you swipe between. When the new tab set needs it, **Apply** offers **Restart now**, because those screens only rebuild their pages at start. Home and Profile stay visible. The Classic look with Direct in the top bar opens the inbox full screen, as Instagram does; keep Direct in the bar to keep the bar there.
 
-### Startup Tab (v27.0.1 development)
+### Startup Tab (v27.0.1)
 
 Choose Startup Tab from the native destinations available in the current configuration. It follows tab identity, order and visibility, with a valid Home/visible-tab fallback. Only a fresh normal app-icon launch uses it; notification, link and restored-session destinations retain their native route.
 ## Themes and Liquid Glass

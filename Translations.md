@@ -1,10 +1,10 @@
 # Translations
 
-Translation support is being prepared for **MyInsta v27.0.1**. MyInsta's own interface follows the language selected **inside Instagram**, including **Follow system**. There is no separate MyInsta language selector. A released APK must include the translation system to use these language packs.
+MyInsta's own interface follows the language selected **inside Instagram**, including **Follow system**. There is no separate MyInsta language selector.
 
-The current authoring catalogue contains **1,748 entries**: 1,730 strings and 18 plural templates, at source revision **2**. English and European Portuguese are complete and synchronized with the application bundle for offline first use. The other **48 authoring files retain 1,708 entries each**; the 40 new Hidden Chats entries and changed existing wording await translation/review in those locales. No missing entries were filled with copied English, and no new locale was added. The existing 45 primary source catalogues and five documented system identity variants remain the supported authoring set. Other locales use the existing downloaded-pack mechanism. Settings, help, About, search, downloads, notifications, the Unsent archive, Instants, injected menus, themes, fonts and accessibility text use the same system. Search recognizes translated labels and their English equivalents.
+The current authoring catalogue contains **3,082 entries**: 3,017 strings and 65 plural templates, at source revision **10**, matching the app catalogue of the upcoming v27.1.0. English and European Portuguese are built into the app. The other 48 language files (43 distinct translations plus five system identity variants) contain every entry. No entry was filled with copied English. Settings, help, About, search, downloads, notifications, History, Analyzer, the Unsent archive, Instants, injected menus, themes, fonts, updates and accessibility text use the same system. Search recognizes translated labels and their English equivalents.
 
-The existing immutable downloadable packs and index remain unchanged at **revision 1**, with **1,598 entries** each. The new source entries await a later pack preparation/release; an older pack uses English fallback for missing new keys. Existing immutable paths were not overwritten. Source revision 2 is not a claim that those new downloadable packs have been published.
+Downloadable language packs are at revision **7** (English and pt-PT **10**). A pack can carry text for features that an older app does not have yet; that text is ignored, and text missing from a pack uses English. Labels drawn in buttons, chips, tabs and segments are kept about as short as the English; the [length review](https://github.com/Noctharion/MyInstaAPP/blob/main/translations/review/2026-11-12/LENGTH.md) lists the shortened ones.
 
 IDs, saved states, filenames, message characters, captions, usernames and user-defined theme/font names keep their existing meanings. Brand and font names stay unchanged. Translation does not change the language of another person's content.
 
@@ -34,8 +34,8 @@ Each open page, menu, dialog or notification keeps its language snapshot. A down
 
 When reporting a wording or layout problem, include the selected Instagram language, the MyInsta version, the screen/control and the text that needs correction. Long labels, larger fonts and right-to-left layouts should be reviewed in the actual app as well as validated in JSON.
 
-## Development validation
+## Validation
 
-The authoring validator accepts partial coverage while checking strict JSON, schema, keys, placeholders and plurals. English and pt-PT have 1,748/1,748 entries; the 48 pending files have 1,708/1,748 entries (97.7%) and retain their existing translations. Technical validation does not complete their missing entries or certify revised meanings. Earlier per-entry independent review records describe the revision-1 delivery and do not certify the current delta. Human/native-speaker review and a full Android language/layout matrix remain pending. Existing delivery pack bytes and the index are preserved. Earlier cache, fallback, corruption, compatibility and Android ICU/bidirectional probes retain their original evidence scope. Build and serialized APK checks do not establish Android rendering or document-provider behavior for the current UI.
+The translation tool checks strict JSON, schema, keys, placeholders and plurals; every language file has 3,082/3,082 entries. Human/native-speaker review and a full Android language/layout matrix remain pending; please report wording or layout problems as described above.
 
-Validation inside the actual Instagram UI remains pending: choosing an app language different from the system, Follow system, language-change relaunch, long text, large fonts and right-to-left layouts. These development builds do not replace the published v27.0.0 release.
+Checks inside the actual Instagram UI remain to be done for an app language different from the system, Follow system, language-change relaunch, long text, large fonts and right-to-left layouts.

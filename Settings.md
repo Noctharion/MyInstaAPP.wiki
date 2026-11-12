@@ -1,8 +1,8 @@
 # MyInsta settings
 
-## Current v27.0.1 development
+## Settings layout (v27.0.1)
 
-The development settings menu offers Grid and List views of the same controls. Search and the view selector share a row when space permits; narrow windows, larger text and long labels use separate rows. The introduction is smaller than the MyInsta title. The selected presentation is saved locally and preserves feature preferences and defaults.
+The settings menu offers Grid and List views of the same controls. Search and the view selector share a row when space permits; narrow windows, larger text and long labels use separate rows. The introduction is smaller than the MyInsta title. The selected presentation is saved locally and preserves feature preferences and defaults.
 
 Personalization, Privacy & control and On Instagram group the feature areas. Backup, Updates, Help & support, Advanced options and About have dedicated MyInsta entries. Related links open the existing control, and Unsent Messages remains available through Messages.
 
