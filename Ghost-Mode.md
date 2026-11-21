@@ -10,7 +10,7 @@ Open **MyInsta → Ghost Mode**. Choose the privacy controls individually, and u
 | Anonymous Story Viewing | Holds the supported Story view receipts; optional explicit marking is configured separately |
 | Anonymous Live Viewing | Suppresses the supported live heartbeat path; initial presence, viewer counts and alternate live paths can differ |
 | Disable Screenshots Detection | Suppresses supported screenshot-notification paths; marked experimental/alpha in the interface |
-| Allow Screenshots in DMs | Allows capture on supported restricted DM screens; independent of screenshot-notification suppression |
+| Allow Screenshots and Screen Recording | Screenshots and screen recording work anywhere in Instagram: DMs and the chat list, view-once media, Stories, Reels, profiles, dialogs and popups. Instagram is not told: screenshot events are dropped and its screen-recording detection stays off. MyInsta's own locked areas (hidden chats, PIN screens, the vault) stay protected. |
 | Hide View Once Opened | Holds supported opened markers for eligible private media; does not recover consumed or expired media |
 | Unlimited View-Once Replays | Extends supported unconsumed replayable media; does not add views to once-only media |
 | Keep View-Once Media | Keeps eligible once/replayable media in the supported permanent viewer mode; does not create a durable download |
